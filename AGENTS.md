@@ -14,6 +14,8 @@ agent-sdk eval --dir .
 npm run check
 ```
 
+UI (Engage-inspired): `npm run agent` + `npm run ui`, or `npm run start`.
+
 Run the CLI under Node, never Bun.
 
 ## Layout
