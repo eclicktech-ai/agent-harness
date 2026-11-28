@@ -5,3 +5,5 @@ node_modules
 memory
 web/dist
 web/node_modules
+web/tsconfig.tsbuildinfo
+*.tsbuildinfo
