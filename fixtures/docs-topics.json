@@ -1,0 +1,4 @@
+{
+  "description": "Pinned topic ids matching bot/lib/docs.ts for smoke prompts",
+  "topics": ["agent-harness", "eval-harness", "hillclimb"]
+}
